@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RealizE プライバシーポリシー</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; max-width: 700px; margin: 40px auto; padding: 0 20px; color: #333; line-height: 1.8; }
+        h1 { font-size: 22px; border-bottom: 1px solid #ddd; padding-bottom: 8px; }
+        h2 { font-size: 18px; margin-top: 32px; }
+        h3 { font-size: 16px; }
+        table { border-collapse: collapse; width: 100%; margin: 16px 0; }
+        th, td { border: 1px solid #ddd; padding: 8px 12px; text-align: left; font-size: 14px; }
+        th { background: #f5f5f5; }
+        a { color: #007AFF; }
+        .back { margin-top: 40px; font-size: 14px; }
+    </style>
+</head>
+<body>
+<h1>RealizE プライバシーポリシー</h1>
+<p>最終更新日：2026年5月13日</p>
+<h2>1. はじめに</h2>
+<p>viedebien（以下「運営者」）は、モバイルアプリケーション「RealizE」（以下「本アプリ」）におけるユーザーのプライバシーを尊重し、個人情報の保護に努めます。本プライバシーポリシーでは、本アプリが収集する情報、その利用目的、および管理方法について説明します。</p>
+<h2>2. 収集する情報</h2>
+<h3>2.1 自動的に収集される情報</h3>
+<ul>
+<li><strong>匿名認証ID</strong>：Firebase Authenticationにより自動生成される匿名の識別子。個人を特定する情報は含まれません。</li>
+</ul>
+<h3>2.2 ユーザーが提供する情報</h3>
+<ul>
+<li><strong>Sign in with Apple認証情報</strong>：ユーザーがSign in with Appleを利用した場合、Appleから提供されるユーザー識別子を取得します。「メールを隠す」を選択した場合、Appleのリレーメールアドレスのみが提供され、運営者が実際のメールアドレスを取得することはありません。</li>
+<li><strong>学習記録</strong>：学習時間、科目名、学習日時</li>
+<li><strong>目標設定情報</strong>：目標名、目標時間、試験日</li>
+<li><strong>便りタブの投稿内容</strong>：ユーザーが任意で投稿するメッセージ</li>
+</ul>
+<h3>2.3 収集しない情報</h3>
+<p>本アプリは以下の情報を収集しません。</p>
+<ul>
+<li>位置情報</li>
+<li>連絡先情報</li>
+<li>写真・動画</li>
+<li>端末の広告識別子（IDFA）</li>
+<li>ユーザーの行動トラッキング情報</li>
+</ul>
+<h2>3. 情報の利用目的</h2>
+<p>収集した情報は、以下の目的にのみ利用します。</p>
+<ul>
+<li>学習記録の保存・表示・統計処理</li>
+<li>目標進捗の管理・表示</li>
+<li>便りタブにおけるメッセージの表示</li>
+<li>Sign in with Appleによるアカウントの復元・端末間の引き継ぎ</li>
+<li>本アプリの機能改善</li>
+</ul>
+<h2>4. 情報の保管</h2>
+<ul>
+<li>ユーザーの情報は、Google Firebase（Firestore）に保管されます。</li>
+<li>Firebaseのセキュリティルールにより、各ユーザーは自身のデータにのみアクセスできます。</li>
+<li>便りタブの投稿内容は、本アプリの性質上、他のユーザーにも表示されます。</li>
+</ul>
+<h2>5. 第三者への提供</h2>
+<p>運営者は、以下の場合を除き、ユーザーの情報を第三者に提供しません。</p>
+<ul>
+<li>法令に基づく場合</li>
+<li>ユーザーの同意がある場合</li>
+<li>人の生命、身体または財産の保護に必要な場合</li>
+</ul>
+<h2>6. 第三者サービス</h2>
+<p>本アプリは以下の第三者サービスを利用しています。</p>
+<ul>
+<li><strong>Firebase Authentication</strong>：認証処理（<a href="https://policies.google.com/privacy">Googleプライバシーポリシー</a>）</li>
+<li><strong>Cloud Firestore</strong>：データ保管（<a href="https://policies.google.com/privacy">Googleプライバシーポリシー</a>）</li>
+<li><strong>Sign in with Apple</strong>：認証処理（<a href="https://www.apple.com/legal/privacy/">Appleプライバシーポリシー</a>）</li>
+</ul>
+<h2>7. 外部送信について（電気通信事業法第27条の12に基づく公表）</h2>
+<p>本アプリは、サービス提供のために以下の情報を外部のサーバーに送信しています。</p>
+<table>
+<thead>
+<tr>
+<th>送信される情報</th>
+<th>送信先</th>
+<th>利用目的</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>匿名認証ID、学習記録データ、目標設定データ、便りタブ投稿内容</td>
+<td>Google LLC（Firebase Authentication / Cloud Firestore）</td>
+<td>ユーザー認証、データの保存・同期</td>
+</tr>
+<tr>
+<td>Apple ID関連の認証トークン</td>
+<td>Apple Inc.（Sign in with Apple）</td>
+<td>アカウント認証・復元</td>
+</tr>
+</tbody>
+</table>
+<p>上記以外の広告SDK、アクセス解析ツール等による外部送信は行っておりません。</p>
+<h2>8. データの削除</h2>
+<ul>
+<li>ユーザーは、アプリ内の設定画面からアカウントおよび関連データの削除を要求できます。</li>
+<li>アカウント削除を行った場合、学習記録・目標設定・便りタブの投稿内容を含むすべてのデータが削除されます。</li>
+<li>削除されたデータは復元できません。</li>
+</ul>
+<h2>9. 子どもの利用について</h2>
+<p>本アプリは13歳以上の方を対象としています。13歳未満のお子様の個人情報を意図的に収集することはありません。13歳未満のお子様が情報を提供していることが判明した場合、速やかに当該情報を削除します。</p>
+<h2>10. セキュリティ</h2>
+<p>運営者は、ユーザーの情報を保護するために合理的な技術的・組織的措置を講じます。ただし、インターネット上の通信やデータ保管において完全なセキュリティを保証することはできません。</p>
+<h2>11. プライバシーポリシーの変更</h2>
+<p>運営者は、本プライバシーポリシーを変更することがあります。重要な変更がある場合は、本アプリ内で通知します。</p>
+<h2>12. お問い合わせ</h2>
+<p>プライバシーに関するお問い合わせは、以下までご連絡ください。</p>
+<p>運営者：viedebien<br />
+メール：[メールアドレスを記入]</p>
+    <div class="back"><a href="/">&larr; viedebien トップページ</a></div>
+</body>
+</html>
